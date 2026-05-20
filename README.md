@@ -1,5 +1,10 @@
 # 基于 LLM + RAG 的知识库问答系统
 
+[![CI](https://github.com/qijiejin25-design/rag-knowledge-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/qijiejin25-design/rag-knowledge-qa/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![LangChain](https://img.shields.io/badge/LangChain-0.2-green)
+![FAISS](https://img.shields.io/badge/FAISS-CPU-orange)
+
 一个支持 **PDF / Word / TXT** 文档导入的检索增强（RAG）问答系统，前端使用 Streamlit，向量检索基于 FAISS，文本切分与链路编排使用 LangChain，LLM 通过 OpenAI 兼容协议接入（同时支持 OpenAI 和 DeepSeek）。
 
 ## 功能特性
